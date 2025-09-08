@@ -1,5 +1,6 @@
 # Runspace.exe — Advanced PowerShell Runspace Console
 <img width="724" height="704" alt="image" src="https://github.com/user-attachments/assets/356f5ac1-2052-4b0b-9c6c-22e8bf102d81" />
+
 ## Overview
 
 `runspace.exe` is a custom .NET Framework 4.8 console application that creates and manages a **PowerShell runspace** outside of the standard `powershell.exe`. This tool was developed as part of OSEP course study to explore and demonstrate **Constrained Language Mode (CLM) bypasses** using runspaces.
